@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexaCorp HR Portal — Careers</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <div class="nav-logo">N</div>
+      <div class="nav-title">Nexa<span>Corp</span> HR</div>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="culture.html">Company Culture</a></li>
+      <li><a href="careers.html" class="active">Careers</a></li>
+      <li><a href="benefits.html">Benefits</a></li>
+      <li><a href="training.html">Training</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+  </nav>
+
+  <div class="page-hero">
+    <span class="eyebrow">Join Our Team</span>
+    <h1>Recruitment &amp; Careers</h1>
+    <p>Find your next opportunity at NexaCorp — from entry-level to executive roles across 38 countries.</p>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span class="sep">/</span>
+      <span>Careers</span>
+    </div>
+  </div>
+
+  <!-- ===== WHY JOIN US ===== -->
+  <section style="background:var(--white);">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Why NexaCorp?</span>
+        <h2>More Than a Job</h2>
+        <p>We offer a career path, not just a position — with growth, purpose, and a global community behind you.</p>
+      </div>
+      <div class="grid-4">
+        <div style="text-align:center; padding:1.5rem;">
+          <div class="icon-box" style="margin:0 auto 1rem;">🌍</div>
+          <h4 style="margin-bottom:0.5rem;">Global Mobility</h4>
+          <p style="font-size:0.9rem; color:var(--text-light);">Transfer or relocate to one of 38 countries with full relocation support.</p>
+        </div>
+        <div style="text-align:center; padding:1.5rem;">
+          <div class="icon-box" style="margin:0 auto 1rem;">📈</div>
+          <h4 style="margin-bottom:0.5rem;">Career Ladders</h4>
+          <p style="font-size:0.9rem; color:var(--text-light);">Defined growth paths, 360-degree reviews, and promotion cycles every 6 months.</p>
+        </div>
+        <div style="text-align:center; padding:1.5rem;">
+          <div class="icon-box" style="margin:0 auto 1rem;">🎓</div>
+          <h4 style="margin-bottom:0.5rem;">Education Budget</h4>
+          <p style="font-size:0.9rem; color:var(--text-light);">$5,000/year per employee for courses, conferences, and certifications.</p>
+        </div>
+        <div style="text-align:center; padding:1.5rem;">
+          <div class="icon-box" style="margin:0 auto 1rem;">🏅</div>
+          <h4 style="margin-bottom:0.5rem;">Competitive Pay</h4>
+          <p style="font-size:0.9rem; color:var(--text-light);">Top-quartile salaries benchmarked annually against industry standards.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== JOB VACANCY LISTINGS ===== -->
+  <section id="apply" style="background:var(--off-white);">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Open Roles</span>
+        <h2>Current Job Vacancies</h2>
+        <p>All positions are open to internal transfers and external applicants. Apply directly through this portal.</p>
+      </div>
+
+      <!-- Filter Bar -->
+      <div style="display:flex; gap:0.75rem; margin-bottom:2.5rem; flex-wrap:wrap; justify-content:center;">
+        <button onclick="filterJobs('all')" class="filter-btn active-filter" id="btn-all" style="padding:10px 22px; border-radius:8px; border:1.5px solid var(--navy); background:var(--navy); color:white; font-family:'Lora',serif; cursor:pointer; font-size:0.88rem;">All Departments</button>
+        <button onclick="filterJobs('tech')" class="filter-btn" id="btn-tech" style="padding:10px 22px; border-radius:8px; border:1.5px solid var(--light-gray); background:var(--white); color:var(--text); font-family:'Lora',serif; cursor:pointer; font-size:0.88rem;">Technology</button>
+        <button onclick="filterJobs('hr')" class="filter-btn" id="btn-hr" style="padding:10px 22px; border-radius:8px; border:1.5px solid var(--light-gray); background:var(--white); color:var(--text); font-family:'Lora',serif; cursor:pointer; font-size:0.88rem;">HR</button>
+        <button onclick="filterJobs('finance')" class="filter-btn" id="btn-finance" style="padding:10px 22px; border-radius:8px; border:1.5px solid var(--light-gray); background:var(--white); color:var(--text); font-family:'Lora',serif; cursor:pointer; font-size:0.88rem;">Finance</button>
+        <button onclick="filterJobs('marketing')" class="filter-btn" id="btn-marketing" style="padding:10px 22px; border-radius:8px; border:1.5px solid var(--light-gray); background:var(--white); color:var(--text); font-family:'Lora',serif; cursor:pointer; font-size:0.88rem;">Marketing</button>
+      </div>
+
+      <!-- Job List (Unordered List) -->
+      <ul class="job-list" id="jobList">
+        <li class="job-item" data-dept="tech">
+          <div class="job-info">
+            <h4>Senior Software Engineer — Backend</h4>
+            <div class="job-meta">
+              <span class="job-tag">💻 Technology</span>
+              <span class="job-tag full-time">✔ Full-Time</span>
+              <span class="job-tag remote">🌐 Remote</span>
+              <span class="job-tag">📍 New York / Global</span>
+            </div>
+          </div>
+          <button class="apply-btn" onclick="showApply('Senior Software Engineer')">Apply Now</button>
+        </li>
+        <li class="job-item" data-dept="hr">
+          <div class="job-info">
+            <h4>HR Business Partner — EMEA</h4>
+            <div class="job-meta">
+              <span class="job-tag">👥 Human Resources</span>
+              <span class="job-tag full-time">✔ Full-Time</span>
+              <span class="job-tag">📍 Amsterdam</span>
+            </div>
+          </div>
+          <button class="apply-btn" onclick="showApply('HR Business Partner EMEA')">Apply Now</button>
+        </li>
+        <li class="job-item" data-dept="finance">
+          <div class="job-info">
+            <h4>Financial Analyst — Global Treasury</h4>
+            <div class="job-meta">
+              <span class="job-tag">💰 Finance</span>
+              <span class="job-tag full-time">✔ Full-Time</span>
+              <span class="job-tag">📍 London</span>
+            </div>
+          </div>
+          <button class="apply-btn" onclick="showApply('Financial Analyst')">Apply Now</button>
+        </li>
+        <li class="job-item" data-dept="tech">
+          <div class="job-info">
+            <h4>Data Scientist — AI & Machine Learning</h4>
+            <div class="job-meta">
+              <span class="job-tag">🤖 Technology</span>
+              <span class="job-tag full-time">✔ Full-Time</span>
+              <span class="job-tag remote">🌐 Remote</span>
+            </div>
+          </div>
+          <button class="apply-btn" onclick="showApply('Data Scientist')">Apply Now</button>
+        </li>
+        <li class="job-item" data-dept="marketing">
+          <div class="job-info">
+            <h4>Global Brand Manager</h4>
+            <div class="job-meta">
+              <span class="job-tag">📣 Marketing</span>
+              <span class="job-tag full-time">✔ Full-Time</span>
+              <span class="job-tag">📍 New York / Singapore</span>
+            </div>
+          </div>
+          <button class="apply-btn" onclick="showApply('Global Brand Manager')">Apply Now</button>
+        </li>
+        <li class="job-item" data-dept="hr">
+          <div class="job-info">
+            <h4>Talent Acquisition Specialist — APAC</h4>
+            <div class="job-meta">
+              <span class="job-tag">👥 Human Resources</span>
+              <span class="job-tag part-time">◑ Part-Time</span>
+              <span class="job-tag remote">🌐 Remote</span>
+              <span class="job-tag">📍 Singapore</span>
+            </div>
+          </div>
+          <button class="apply-btn" onclick="showApply('Talent Acquisition Specialist')">Apply Now</button>
+        </li>
+        <li class="job-item" data-dept="tech">
+          <div class="job-info">
+            <h4>DevOps Engineer — Cloud Infrastructure</h4>
+            <div class="job-meta">
+              <span class="job-tag">☁️ Technology</span>
+              <span class="job-tag full-time">✔ Full-Time</span>
+              <span class="job-tag remote">🌐 Remote</span>
+            </div>
+          </div>
+          <button class="apply-btn" onclick="showApply('DevOps Engineer')">Apply Now</button>
+        </li>
+        <li class="job-item" data-dept="finance">
+          <div class="job-info">
+            <h4>Internal Audit Manager</h4>
+            <div class="job-meta">
+              <span class="job-tag">📊 Finance</span>
+              <span class="job-tag full-time">✔ Full-Time</span>
+              <span class="job-tag">📍 Lagos</span>
+            </div>
+          </div>
+          <button class="apply-btn" onclick="showApply('Internal Audit Manager')">Apply Now</button>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== HIRING PROCESS ===== -->
+  <section style="background:var(--white);">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">How It Works</span>
+        <h2>Our Hiring Process</h2>
+        <p>We keep things transparent, fair, and human. Here's what to expect when you apply.</p>
+      </div>
+      <div style="display:grid; grid-template-columns:repeat(5,1fr); gap:1rem; position:relative;">
+        <div style="position:absolute; top:35px; left:10%; right:10%; height:2px; background:linear-gradient(90deg,var(--accent),var(--accent-light)); z-index:0; display:none;" class="desktop-line"></div>
+        <div style="text-align:center; position:relative; z-index:1;" class="process-step">
+          <div style="width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,var(--navy),var(--blue));display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin:0 auto 1rem;border:3px solid var(--accent);">1️⃣</div>
+          <h4 style="font-size:0.95rem; margin-bottom:0.4rem;">Apply Online</h4>
+          <p style="font-size:0.82rem; color:var(--text-light);">Submit your resume and cover letter via our portal.</p>
+        </div>
+        <div style="text-align:center; position:relative; z-index:1;">
+          <div style="width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,var(--navy),var(--blue));display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin:0 auto 1rem;border:3px solid var(--accent);">2️⃣</div>
+          <h4 style="font-size:0.95rem; margin-bottom:0.4rem;">HR Screening</h4>
+          <p style="font-size:0.82rem; color:var(--text-light);">30-minute call with HR to discuss your background.</p>
+        </div>
+        <div style="text-align:center; position:relative; z-index:1;">
+          <div style="width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,var(--navy),var(--blue));display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin:0 auto 1rem;border:3px solid var(--accent);">3️⃣</div>
+          <h4 style="font-size:0.95rem; margin-bottom:0.4rem;">Skills Assessment</h4>
+          <p style="font-size:0.82rem; color:var(--text-light);">Role-specific task or technical exercise (take-home).</p>
+        </div>
+        <div style="text-align:center; position:relative; z-index:1;">
+          <div style="width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,var(--navy),var(--blue));display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin:0 auto 1rem;border:3px solid var(--accent);">4️⃣</div>
+          <h4 style="font-size:0.95rem; margin-bottom:0.4rem;">Panel Interview</h4>
+          <p style="font-size:0.82rem; color:var(--text-light);">Meet the team — structured, bias-free interviews.</p>
+        </div>
+        <div style="text-align:center; position:relative; z-index:1;">
+          <div style="width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent-light));display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin:0 auto 1rem;border:3px solid var(--accent);">🎉</div>
+          <h4 style="font-size:0.95rem; margin-bottom:0.4rem;">Offer & Onboard</h4>
+          <p style="font-size:0.82rem; color:var(--text-light);">Receive your offer within 5 business days.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MODAL ===== -->
+  <div id="applyModal" style="display:none; position:fixed; inset:0; background:rgba(10,22,40,0.85); z-index:9999; align-items:center; justify-content:center;">
+    <div style="background:white; border-radius:20px; padding:2.5rem; max-width:480px; width:90%; position:relative;">
+      <button onclick="document.getElementById('applyModal').style.display='none'" style="position:absolute; top:16px; right:20px; background:none; border:none; font-size:1.5rem; cursor:pointer; color:var(--text-light);">✕</button>
+      <h3 style="margin-bottom:0.5rem;" id="modalTitle">Apply for Position</h3>
+      <p style="color:var(--text-light); margin-bottom:1.5rem; font-size:0.9rem;">Fill in your details and our HR team will be in touch within 3 business days.</p>
+      <div style="display:flex; flex-direction:column; gap:1rem;">
+        <input type="text" placeholder="Full Name" style="padding:12px 16px; border:1.5px solid var(--light-gray); border-radius:8px; font-family:'Lora',serif; font-size:0.95rem; outline:none;">
+        <input type="email" placeholder="Email Address" style="padding:12px 16px; border:1.5px solid var(--light-gray); border-radius:8px; font-family:'Lora',serif; font-size:0.95rem; outline:none;">
+        <input type="text" placeholder="LinkedIn or Portfolio URL (optional)" style="padding:12px 16px; border:1.5px solid var(--light-gray); border-radius:8px; font-family:'Lora',serif; font-size:0.95rem; outline:none;">
+        <textarea placeholder="Why are you interested in this role?" style="padding:12px 16px; border:1.5px solid var(--light-gray); border-radius:8px; font-family:'Lora',serif; font-size:0.95rem; outline:none; height:100px; resize:vertical;"></textarea>
+        <button class="btn-primary" onclick="submitApp()" style="width:100%; justify-content:center;">Submit Application ✓</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-brand">
+          <div class="nav-logo">N</div>
+          <div class="nav-title" style="font-size:1.2rem;">Nexa<span style="color:var(--accent);">Corp</span> HR</div>
+        </div>
+        <p>Your central hub for everything employee-related at NexaCorp.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="culture.html">Company Culture</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="benefits.html">Benefits</a></li>
+          <li><a href="training.html">Training</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Careers</h4>
+        <ul>
+          <li><a href="careers.html#apply">All Openings</a></li>
+          <li><a href="#">Internship Programme</a></li>
+          <li><a href="#">Graduate Scheme</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact HR</h4>
+        <ul>
+          <li><a href="mailto:careers@nexacorp.com">careers@nexacorp.com</a></li>
+          <li><a href="tel:+15551234567">+1 555 123 4567</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2025 NexaCorp HR Portal. All rights reserved.</span>
+      <span>BIWD2208 Web Design &mdash; Limkokwing University, Lesotho</span>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('navbar').classList.toggle('nav-open');
+    }
+
+    function filterJobs(dept) {
+      const items = document.querySelectorAll('#jobList .job-item');
+      items.forEach(item => {
+        item.style.display = (dept === 'all' || item.dataset.dept === dept) ? 'flex' : 'none';
+      });
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.style.background = 'var(--white)';
+        btn.style.color = 'var(--text)';
+        btn.style.borderColor = 'var(--light-gray)';
+      });
+      const activeBtn = document.getElementById('btn-' + dept);
+      if (activeBtn) {
+        activeBtn.style.background = 'var(--navy)';
+        activeBtn.style.color = 'white';
+        activeBtn.style.borderColor = 'var(--navy)';
+      }
+    }
+
+    function showApply(title) {
+      document.getElementById('modalTitle').textContent = 'Apply for: ' + title;
+      document.getElementById('applyModal').style.display = 'flex';
+    }
+
+    function submitApp() {
+      document.getElementById('applyModal').style.display = 'none';
+      alert('✅ Application submitted! Our HR team will be in touch within 3 business days.');
+    }
+  </script>
+</body>
+</html>

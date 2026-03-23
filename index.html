@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexaCorp HR Portal — Home</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <div class="nav-logo">N</div>
+      <div class="nav-title">Nexa<span>Corp</span> HR</div>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="culture.html">Company Culture</a></li>
+      <li><a href="careers.html">Careers</a></li>
+      <li><a href="benefits.html">Benefits</a></li>
+      <li><a href="training.html">Training</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="eyebrow animate-up">Welcome to NexaCorp HR Portal</div>
+        <h1 class="animate-up animate-delay-1">
+          Your People.<br/>Our <span>Priority.</span>
+        </h1>
+        <p class="animate-up animate-delay-2">
+          Empowering every NexaCorp employee with the tools, resources, and information they need to thrive in their careers and beyond.
+        </p>
+        <div class="animate-up animate-delay-3">
+          <a href="careers.html" class="btn-primary">View Open Roles &#8594;</a>
+          <a href="benefits.html" class="btn-secondary">My Benefits</a>
+        </div>
+
+        <div class="hero-stats animate-up animate-delay-4">
+          <div class="stat-card">
+            <span class="stat-number">4,200+</span>
+            <span class="stat-label">Employees</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">38</span>
+            <span class="stat-label">Countries</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">96%</span>
+            <span class="stat-label">Satisfaction</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-image-panel">
+        <div class="hero-img-main-placeholder">
+          <span>🏢</span>
+          <span style="font-size:0.9rem; letter-spacing:0.1em; text-transform:uppercase;">NexaCorp HQ</span>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:1rem;">
+          <div style="height:120px; border-radius:12px; background:linear-gradient(135deg,rgba(26,58,107,0.8),rgba(10,22,40,0.9)); display:flex; align-items:center; justify-content:center; font-size:2rem; border:2px solid rgba(232,160,32,0.2);">🤝</div>
+          <div style="height:120px; border-radius:12px; background:linear-gradient(135deg,rgba(232,160,32,0.15),rgba(10,22,40,0.9)); display:flex; align-items:center; justify-content:center; font-size:2rem; border:2px solid rgba(232,160,32,0.2);">🌍</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== QUICK LINKS ===== -->
+  <section style="background:var(--white); padding:3.5rem 2rem;">
+    <div class="container">
+      <div class="grid-4">
+        <a href="culture.html" class="card" style="text-decoration:none;">
+          <div class="card-body" style="display:flex; gap:1rem; align-items:flex-start;">
+            <div class="icon-box">🌱</div>
+            <div>
+              <h3>Company Culture</h3>
+              <p>Our values, diversity commitments, and what makes NexaCorp special.</p>
+            </div>
+          </div>
+        </a>
+        <a href="careers.html" class="card" style="text-decoration:none;">
+          <div class="card-body" style="display:flex; gap:1rem; align-items:flex-start;">
+            <div class="icon-box">💼</div>
+            <div>
+              <h3>Careers</h3>
+              <p>Explore open positions across all departments and global offices.</p>
+            </div>
+          </div>
+        </a>
+        <a href="benefits.html" class="card" style="text-decoration:none;">
+          <div class="card-body" style="display:flex; gap:1rem; align-items:flex-start;">
+            <div class="icon-box">🛡️</div>
+            <div>
+              <h3>Benefits</h3>
+              <p>Health, wellness, financial security, and lifestyle perks.</p>
+            </div>
+          </div>
+        </a>
+        <a href="training.html" class="card" style="text-decoration:none;">
+          <div class="card-body" style="display:flex; gap:1rem; align-items:flex-start;">
+            <div class="icon-box">📚</div>
+            <div>
+              <h3>Training</h3>
+              <p>Courses, mentorship, and professional growth programs.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section style="background:var(--off-white);">
+    <div class="container">
+      <div class="grid-2" style="align-items:center; gap:4rem;">
+        <div>
+          <span class="badge badge-gold" style="margin-bottom:1rem;">About NexaCorp</span>
+          <h2 style="margin-bottom:1.25rem; font-size:clamp(1.8rem,3vw,2.5rem);">A Global Leader in Innovation & People</h2>
+          <p style="color:var(--text-light); margin-bottom:1rem;">Founded in 2001, NexaCorp has grown from a small tech consultancy into a global enterprise with operations in 38 countries. We believe that our greatest asset is our people — which is why we invest deeply in your growth, well-being, and success.</p>
+          <p style="color:var(--text-light); margin-bottom:2rem;">Our HR portal is your central hub for all employee resources, policies, career opportunities, and everything that makes your journey at NexaCorp extraordinary.</p>
+          <ul style="list-style:none; display:flex; flex-direction:column; gap:0.75rem;">
+            <li style="display:flex; align-items:center; gap:10px; font-size:0.95rem;"><span style="color:var(--accent); font-size:1.1rem;">✦</span> <a href="policies.html" style="color:var(--blue); font-weight:600; border-bottom:1px solid rgba(26,58,107,0.3);">Employee Code of Conduct Policy</a></li>
+            <li style="display:flex; align-items:center; gap:10px; font-size:0.95rem;"><span style="color:var(--accent); font-size:1.1rem;">✦</span> <a href="policies.html" style="color:var(--blue); font-weight:600; border-bottom:1px solid rgba(26,58,107,0.3);">Remote Work &amp; Hybrid Policy</a></li>
+            <li style="display:flex; align-items:center; gap:10px; font-size:0.95rem;"><span style="color:var(--accent); font-size:1.1rem;">✦</span> <a href="policies.html" style="color:var(--blue); font-weight:600; border-bottom:1px solid rgba(26,58,107,0.3);">Leave &amp; Absence Policy</a></li>
+            <li style="display:flex; align-items:center; gap:10px; font-size:0.95rem;"><span style="color:var(--accent); font-size:1.1rem;">✦</span> <a href="policies.html" style="color:var(--blue); font-weight:600; border-bottom:1px solid rgba(26,58,107,0.3);">Health &amp; Safety Policy</a></li>
+          </ul>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:1.25rem;">
+          <div style="background:linear-gradient(135deg,var(--navy),var(--blue)); border-radius:16px; padding:2.5rem 1.5rem; text-align:center; color:white;">
+            <div style="font-family:'Playfair Display',serif; font-size:2.8rem; font-weight:900; color:var(--accent);">2001</div>
+            <div style="font-size:0.88rem; opacity:0.7; margin-top:0.5rem; text-transform:uppercase; letter-spacing:0.08em;">Founded</div>
+          </div>
+          <div style="background:var(--white); border-radius:16px; padding:2.5rem 1.5rem; text-align:center; box-shadow:var(--card-shadow);">
+            <div style="font-family:'Playfair Display',serif; font-size:2.8rem; font-weight:900; color:var(--navy);">$4.2B</div>
+            <div style="font-size:0.88rem; color:var(--text-light); margin-top:0.5rem; text-transform:uppercase; letter-spacing:0.08em;">Revenue</div>
+          </div>
+          <div style="background:var(--white); border-radius:16px; padding:2.5rem 1.5rem; text-align:center; box-shadow:var(--card-shadow);">
+            <div style="font-family:'Playfair Display',serif; font-size:2.8rem; font-weight:900; color:var(--navy);">38</div>
+            <div style="font-size:0.88rem; color:var(--text-light); margin-top:0.5rem; text-transform:uppercase; letter-spacing:0.08em;">Countries</div>
+          </div>
+          <div style="background:linear-gradient(135deg,var(--accent),var(--accent-light)); border-radius:16px; padding:2.5rem 1.5rem; text-align:center;">
+            <div style="font-family:'Playfair Display',serif; font-size:2.8rem; font-weight:900; color:var(--navy);">A+</div>
+            <div style="font-size:0.88rem; color:var(--navy); margin-top:0.5rem; text-transform:uppercase; letter-spacing:0.08em; opacity:0.75;">Rated Employer</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LEADERSHIP TEAM ===== -->
+  <section style="background:var(--white);">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Leadership</span>
+        <h2>Meet Our HR Team</h2>
+        <p>Our dedicated HR professionals are here to support you every step of the way.</p>
+      </div>
+      <div class="staff-grid">
+        <div class="staff-card">
+          <div class="staff-img-placeholder">👩‍💼</div>
+          <div class="staff-info">
+            <h4>Sarah Mitchell</h4>
+            <span>Chief HR Officer</span>
+          </div>
+        </div>
+        <div class="staff-card">
+          <div class="staff-img-placeholder">👨‍💼</div>
+          <div class="staff-info">
+            <h4>James Okonkwo</h4>
+            <span>Head of Talent Acquisition</span>
+          </div>
+        </div>
+        <div class="staff-card">
+          <div class="staff-img-placeholder">👩‍🏫</div>
+          <div class="staff-info">
+            <h4>Priya Sharma</h4>
+            <span>Learning &amp; Development Lead</span>
+          </div>
+        </div>
+        <div class="staff-card">
+          <div class="staff-img-placeholder">👨‍⚕️</div>
+          <div class="staff-info">
+            <h4>Daniel Ferreira</h4>
+            <span>Employee Wellness Manager</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section style="background:var(--off-white);">
+    <div class="container">
+      <div class="cta-banner">
+        <span class="badge badge-gold" style="margin-bottom:1.25rem;">Ready to Grow?</span>
+        <h2 style="font-size:clamp(1.8rem,3vw,2.6rem);">Take the Next Step in Your Career</h2>
+        <p>Whether you're looking to advance within NexaCorp or join our team for the first time, we have opportunities built for you.</p>
+        <a href="careers.html" class="btn-primary">Explore Opportunities &#8594;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-brand" style="margin-bottom:0;">
+          <div class="nav-logo">N</div>
+          <div class="nav-title" style="font-size:1.2rem;">Nexa<span style="color:var(--accent);">Corp</span> HR</div>
+        </div>
+        <p>Your central hub for everything employee-related at NexaCorp — policies, careers, benefits, and more.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="culture.html">Company Culture</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="benefits.html">Benefits</a></li>
+          <li><a href="training.html">Training</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="policies.html">HR Policies</a></li>
+          <li><a href="careers.html#apply">Apply Now</a></li>
+          <li><a href="benefits.html#health">Health Benefits</a></li>
+          <li><a href="training.html#calendar">Training Calendar</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact HR</h4>
+        <ul>
+          <li><a href="mailto:hr@nexacorp.com">hr@nexacorp.com</a></li>
+          <li><a href="tel:+15551234567">+1 555 123 4567</a></li>
+          <li><a href="#">HR Help Desk</a></li>
+          <li><a href="#">Submit a Ticket</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2025 NexaCorp HR Portal. All rights reserved.</span>
+      <span>Built for BIWD2208 Web Design &mdash; Limkokwing University, Lesotho</span>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('navbar').classList.toggle('nav-open');
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexaCorp HR Portal — Company Culture</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <div class="nav-logo">N</div>
+      <div class="nav-title">Nexa<span>Corp</span> HR</div>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="culture.html" class="active">Company Culture</a></li>
+      <li><a href="careers.html">Careers</a></li>
+      <li><a href="benefits.html">Benefits</a></li>
+      <li><a href="training.html">Training</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HERO ===== -->
+  <div class="page-hero">
+    <span class="eyebrow">Our Identity</span>
+    <h1>Company Culture</h1>
+    <p>We build more than products — we build a community rooted in respect, innovation, and belonging.</p>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span class="sep">/</span>
+      <span>Company Culture</span>
+    </div>
+  </div>
+
+  <!-- ===== MISSION & VALUES ===== -->
+  <section style="background:var(--white);">
+    <div class="container">
+      <div class="grid-2" style="align-items:center; gap:4rem;">
+        <div>
+          <span class="badge badge-gold" style="margin-bottom:1rem;">Our Mission</span>
+          <h2 style="margin-bottom:1.25rem;">To Empower People, Drive Innovation, and Build a Better World</h2>
+          <p style="color:var(--text-light); margin-bottom:1rem;">At NexaCorp, culture isn't a poster on the wall — it's the lived experience of every team member, every day. From our onboarding program to our executive leadership, we are committed to fostering an environment where every voice matters.</p>
+          <p style="color:var(--text-light); margin-bottom:2rem;">We believe that diverse teams build better solutions, that psychological safety drives creativity, and that work should be meaningful beyond the paycheck.</p>
+          <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+            <span class="badge badge-navy" style="padding:8px 18px;">🌍 Inclusive</span>
+            <span class="badge badge-navy" style="padding:8px 18px;">💡 Innovative</span>
+            <span class="badge badge-navy" style="padding:8px 18px;">🤝 Collaborative</span>
+            <span class="badge badge-navy" style="padding:8px 18px;">🌱 Sustainable</span>
+          </div>
+        </div>
+        <div style="background:linear-gradient(135deg,var(--navy),var(--blue)); border-radius:20px; padding:3rem; color:white; position:relative; overflow:hidden;">
+          <div style="position:absolute; top:-30%; right:-20%; width:300px; height:300px; background:radial-gradient(circle, rgba(232,160,32,0.15) 0%, transparent 65%);"></div>
+          <h3 style="color:var(--accent); margin-bottom:1.5rem; font-size:1.5rem;">Our Core Values</h3>
+          <ul style="list-style:none; display:flex; flex-direction:column; gap:1.25rem; position:relative; z-index:1;">
+            <li style="display:flex; gap:1rem; align-items:flex-start;">
+              <span style="font-size:1.5rem; flex-shrink:0;">🧡</span>
+              <div>
+                <strong style="display:block; margin-bottom:0.3rem; color:var(--accent-light);">People First</strong>
+                <span style="font-size:0.9rem; opacity:0.75;">Every decision starts with how it impacts our people — employees, clients, and communities alike.</span>
+              </div>
+            </li>
+            <li style="display:flex; gap:1rem; align-items:flex-start;">
+              <span style="font-size:1.5rem; flex-shrink:0;">🔍</span>
+              <div>
+                <strong style="display:block; margin-bottom:0.3rem; color:var(--accent-light);">Radical Transparency</strong>
+                <span style="font-size:0.9rem; opacity:0.75;">We communicate openly and honestly at every level of the organization.</span>
+              </div>
+            </li>
+            <li style="display:flex; gap:1rem; align-items:flex-start;">
+              <span style="font-size:1.5rem; flex-shrink:0;">🚀</span>
+              <div>
+                <strong style="display:block; margin-bottom:0.3rem; color:var(--accent-light);">Continuous Growth</strong>
+                <span style="font-size:0.9rem; opacity:0.75;">We invest in learning at every stage — from interns to senior leaders.</span>
+              </div>
+            </li>
+            <li style="display:flex; gap:1rem; align-items:flex-start;">
+              <span style="font-size:1.5rem; flex-shrink:0;">⚖️</span>
+              <div>
+                <strong style="display:block; margin-bottom:0.3rem; color:var(--accent-light);">Equity & Belonging</strong>
+                <span style="font-size:0.9rem; opacity:0.75;">We actively dismantle barriers and ensure every team member belongs and thrives.</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DEI SECTION ===== -->
+  <section style="background:var(--off-white);">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Diversity, Equity & Inclusion</span>
+        <h2>Built on Belonging</h2>
+        <p>Our DEI commitments go beyond metrics — they're embedded in how we hire, develop, promote, and celebrate our people.</p>
+      </div>
+      <div class="grid-3">
+        <div class="benefit-card">
+          <div class="icon-box">🌈</div>
+          <h3>Diverse Hiring</h3>
+          <p>Structured interviews, blind resume reviews, and partnerships with diverse candidate pipelines ensure equitable access to NexaCorp roles.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="icon-box">🏛️</div>
+          <h3>ERG Networks</h3>
+          <p>Eight active Employee Resource Groups — from Women in Tech to LGBTQ+ Alliance — provide community, advocacy, and mentorship.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="icon-box">📊</div>
+          <h3>Pay Equity Audits</h3>
+          <p>Annual third-party pay equity audits ensure compensation fairness across gender, ethnicity, and tenure at every level.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WORK ENVIRONMENT ===== -->
+  <section style="background:var(--white);">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Where We Work</span>
+        <h2>Flexible, Modern Workspaces</h2>
+        <p>Whether at headquarters, a regional hub, or fully remote — your workspace is designed for focus and collaboration.</p>
+      </div>
+      <div class="grid-2" style="gap:1.5rem; margin-bottom:2rem;">
+        <div style="height:280px; border-radius:16px; background:linear-gradient(135deg,var(--navy-mid),var(--blue)); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1rem; color:white; box-shadow:var(--card-shadow);">
+          <span style="font-size:4rem;">🏙️</span>
+          <span style="font-family:'Playfair Display',serif; font-size:1.2rem; font-weight:700;">Global HQ — New York</span>
+          <span style="font-size:0.85rem; opacity:0.65;">12 floors · 1,400 employees</span>
+        </div>
+        <div style="height:280px; border-radius:16px; background:linear-gradient(135deg,rgba(232,160,32,0.15),var(--off-white)); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1rem; box-shadow:var(--card-shadow);">
+          <span style="font-size:4rem;">🌿</span>
+          <span style="font-family:'Playfair Display',serif; font-size:1.2rem; font-weight:700; color:var(--navy);">EMEA Hub — Amsterdam</span>
+          <span style="font-size:0.85rem; color:var(--text-light);">LEED Platinum certified · 800 employees</span>
+        </div>
+      </div>
+      <div class="grid-3" style="gap:1.5rem;">
+        <div class="card">
+          <div class="card-body">
+            <div class="icon-box" style="margin-bottom:1rem;">🏠</div>
+            <h3>Remote-First Culture</h3>
+            <p>65% of our team works remotely. We provide home office stipends, async-first communication tools, and virtual team-building.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <div class="icon-box" style="margin-bottom:1rem;">☕</div>
+            <h3>Collaborative Spaces</h3>
+            <p>Hub offices feature open lounges, focus pods, rooftop gardens, and state-of-the-art video conferencing suites.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <div class="icon-box" style="margin-bottom:1rem;">🌐</div>
+            <h3>12 Regional Offices</h3>
+            <p>From Lagos to Singapore, our offices are designed for the local community while maintaining NexaCorp's global identity.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EMPLOYEE VOICES ===== -->
+  <section class="section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow" style="color:var(--accent);">Hear It From Our Team</span>
+        <h2>Employee Voices</h2>
+      </div>
+      <div class="grid-3">
+        <div style="background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.1); border-radius:16px; padding:2rem;">
+          <div style="font-size:2rem; margin-bottom:1rem; color:var(--accent);">&ldquo;</div>
+          <p style="color:rgba(255,255,255,0.8); font-style:italic; margin-bottom:1.5rem; font-size:0.95rem;">"NexaCorp gave me the opportunity to move from Lagos to Amsterdam, then lead a global team of 30 — all within five years. The growth is real."</p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div style="width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent-light));display:flex;align-items:center;justify-content:center;font-size:1.2rem;">👩</div>
+            <div>
+              <strong style="color:white;display:block;font-size:0.9rem;">Adaeze Nwosu</strong>
+              <span style="color:rgba(255,255,255,0.5);font-size:0.82rem;">Senior Product Manager, Amsterdam</span>
+            </div>
+          </div>
+        </div>
+        <div style="background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.1); border-radius:16px; padding:2rem;">
+          <div style="font-size:2rem; margin-bottom:1rem; color:var(--accent);">&ldquo;</div>
+          <p style="color:rgba(255,255,255,0.8); font-style:italic; margin-bottom:1.5rem; font-size:0.95rem;">"The parental leave policy here is genuinely family-first. Six months fully paid for both parents — I've never felt more valued as a person, not just an employee."</p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div style="width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--navy));display:flex;align-items:center;justify-content:center;font-size:1.2rem;">👨</div>
+            <div>
+              <strong style="color:white;display:block;font-size:0.9rem;">Marcus Chen</strong>
+              <span style="color:rgba(255,255,255,0.5);font-size:0.82rem;">Engineering Lead, Singapore</span>
+            </div>
+          </div>
+        </div>
+        <div style="background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.1); border-radius:16px; padding:2rem;">
+          <div style="font-size:2rem; margin-bottom:1rem; color:var(--accent);">&ldquo;</div>
+          <p style="color:rgba(255,255,255,0.8); font-style:italic; margin-bottom:1.5rem; font-size:0.95rem;">"The Women in Tech ERG literally changed my career. I found my sponsor, my mentor, and my best work friends all through that group."</p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div style="width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--accent-light),var(--accent));display:flex;align-items:center;justify-content:center;font-size:1.2rem;">👩‍💻</div>
+            <div>
+              <strong style="color:white;display:block;font-size:0.9rem;">Layla Hassan</strong>
+              <span style="color:rgba(255,255,255,0.5);font-size:0.82rem;">Software Engineer, Dubai</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AWARDS ===== -->
+  <section style="background:var(--off-white);">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Recognition</span>
+        <h2>Award-Winning Workplace</h2>
+      </div>
+      <div class="grid-4">
+        <div style="background:var(--white); border-radius:14px; padding:1.75rem; text-align:center; box-shadow:var(--card-shadow);">
+          <div style="font-size:2.5rem; margin-bottom:0.75rem;">🏆</div>
+          <strong style="display:block; font-size:0.95rem; margin-bottom:0.3rem;">Fortune 100</strong>
+          <span style="font-size:0.82rem; color:var(--text-light);">Best Companies to Work For — 2024</span>
+        </div>
+        <div style="background:var(--white); border-radius:14px; padding:1.75rem; text-align:center; box-shadow:var(--card-shadow);">
+          <div style="font-size:2.5rem; margin-bottom:0.75rem;">⭐</div>
+          <strong style="display:block; font-size:0.95rem; margin-bottom:0.3rem;">Glassdoor</strong>
+          <span style="font-size:0.82rem; color:var(--text-light);">Top 50 Employer — 4.7/5 Rating</span>
+        </div>
+        <div style="background:var(--white); border-radius:14px; padding:1.75rem; text-align:center; box-shadow:var(--card-shadow);">
+          <div style="font-size:2.5rem; margin-bottom:0.75rem;">🌈</div>
+          <strong style="display:block; font-size:0.95rem; margin-bottom:0.3rem;">HRC Equality Index</strong>
+          <span style="font-size:0.82rem; color:var(--text-light);">100% Score — 6 Consecutive Years</span>
+        </div>
+        <div style="background:var(--white); border-radius:14px; padding:1.75rem; text-align:center; box-shadow:var(--card-shadow);">
+          <div style="font-size:2.5rem; margin-bottom:0.75rem;">🌍</div>
+          <strong style="display:block; font-size:0.95rem; margin-bottom:0.3rem;">LinkedIn</strong>
+          <span style="font-size:0.82rem; color:var(--text-light);">Top Company to Work For — EMEA</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-brand">
+          <div class="nav-logo">N</div>
+          <div class="nav-title" style="font-size:1.2rem;">Nexa<span style="color:var(--accent);">Corp</span> HR</div>
+        </div>
+        <p>Your central hub for everything employee-related at NexaCorp — policies, careers, benefits, and more.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="culture.html">Company Culture</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="benefits.html">Benefits</a></li>
+          <li><a href="training.html">Training</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="policies.html">HR Policies</a></li>
+          <li><a href="#">ERG Groups</a></li>
+          <li><a href="#">DEI Reports</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact HR</h4>
+        <ul>
+          <li><a href="mailto:hr@nexacorp.com">hr@nexacorp.com</a></li>
+          <li><a href="tel:+15551234567">+1 555 123 4567</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2025 NexaCorp HR Portal. All rights reserved.</span>
+      <span>BIWD2208 Web Design &mdash; Limkokwing University, Lesotho</span>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('navbar').classList.toggle('nav-open');
+    }
+  </script>
+</body>
+</html>

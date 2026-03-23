@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexaCorp HR Portal — Employee Benefits</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <div class="nav-logo">N</div>
+      <div class="nav-title">Nexa<span>Corp</span> HR</div>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="culture.html">Company Culture</a></li>
+      <li><a href="careers.html">Careers</a></li>
+      <li><a href="benefits.html" class="active">Benefits</a></li>
+      <li><a href="training.html">Training</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+  </nav>
+
+  <div class="page-hero">
+    <span class="eyebrow">Employee Perks</span>
+    <h1>Benefits &amp; Wellbeing</h1>
+    <p>Comprehensive benefits designed to support your health, wealth, and happiness — inside and outside of work.</p>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span class="sep">/</span>
+      <span>Employee Benefits</span>
+    </div>
+  </div>
+
+  <!-- ===== OVERVIEW ===== -->
+  <section style="background:var(--white);">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Total Rewards</span>
+        <h2>A Complete Benefits Package</h2>
+        <p>At NexaCorp, benefits aren't just a checklist — they're our commitment to your whole-person wellbeing.</p>
+      </div>
+      <div class="grid-4">
+        <div style="text-align:center; padding:1.5rem 1rem; background:var(--off-white); border-radius:14px;">
+          <div style="font-size:2.5rem; margin-bottom:0.75rem;">❤️</div>
+          <h4 style="font-size:0.95rem; margin-bottom:0.3rem;">Health &amp; Medical</h4>
+          <p style="font-size:0.82rem; color:var(--text-light);">Full medical, dental, and vision coverage.</p>
+        </div>
+        <div style="text-align:center; padding:1.5rem 1rem; background:var(--off-white); border-radius:14px;">
+          <div style="font-size:2.5rem; margin-bottom:0.75rem;">💰</div>
+          <h4 style="font-size:0.95rem; margin-bottom:0.3rem;">Financial Security</h4>
+          <p style="font-size:0.82rem; color:var(--text-light);">Pension, equity, and bonus programs.</p>
+        </div>
+        <div style="text-align:center; padding:1.5rem 1rem; background:var(--off-white); border-radius:14px;">
+          <div style="font-size:2.5rem; margin-bottom:0.75rem;">🌴</div>
+          <h4 style="font-size:0.95rem; margin-bottom:0.3rem;">Time Off</h4>
+          <p style="font-size:0.82rem; color:var(--text-light);">Generous leave including unlimited PTO tiers.</p>
+        </div>
+        <div style="text-align:center; padding:1.5rem 1rem; background:var(--off-white); border-radius:14px;">
+          <div style="font-size:2.5rem; margin-bottom:0.75rem;">🧘</div>
+          <h4 style="font-size:0.95rem; margin-bottom:0.3rem;">Wellness</h4>
+          <p style="font-size:0.82rem; color:var(--text-light);">Mental health, fitness, and lifestyle perks.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HEALTH BENEFITS ===== -->
+  <section id="health" style="background:var(--off-white);">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Health &amp; Medical</span>
+        <h2>Your Health, Fully Covered</h2>
+        <p>NexaCorp covers 100% of employee premiums and 80% of dependent premiums across all health plans.</p>
+      </div>
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <div class="icon-box">🏥</div>
+          <h3>Comprehensive Medical</h3>
+          <p>Gold-tier health insurance with $0 deductible for in-network care, specialist visits, hospital stays, surgery, and preventive care. Family coverage included.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="icon-box">🦷</div>
+          <h3>Dental &amp; Vision</h3>
+          <p>Annual dental cleanings, major dental work up to $3,000/year, and vision coverage including frames, contacts, and LASIK discounts.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="icon-box">🧠</div>
+          <h3>Mental Health Support</h3>
+          <p>24/7 access to therapists via the NexaMind app. 12 free sessions per year with licensed counselors, plus mental health days beyond standard PTO.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="icon-box">👶</div>
+          <h3>Family Planning</h3>
+          <p>Fertility treatment coverage up to $20,000, adoption assistance up to $10,000, and 26 weeks fully paid parental leave for all parents.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="icon-box">💊</div>
+          <h3>Prescription Benefits</h3>
+          <p>Generic prescriptions at $0 copay. A mail-order pharmacy program offers 90-day supplies at reduced cost for maintenance medications.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="icon-box">🌡️</div>
+          <h3>Telehealth Access</h3>
+          <p>Unlimited virtual doctor visits at no cost, available 24/7. Specialist teleconsultations available same-day for urgent care needs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FINANCIAL BENEFITS ===== -->
+  <section style="background:var(--white);">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Financial Wellness</span>
+        <h2>Build Your Financial Future</h2>
+        <p>From your first paycheck to retirement, NexaCorp invests in your long-term financial security.</p>
+      </div>
+      <div class="grid-2" style="gap:2rem; align-items:start;">
+        <div>
+          <ul style="list-style:none; display:flex; flex-direction:column; gap:1rem;">
+            <li style="background:var(--off-white); border-radius:12px; padding:1.5rem; display:flex; gap:1rem; align-items:flex-start;">
+              <span style="font-size:1.5rem; flex-shrink:0;">📈</span>
+              <div>
+                <strong style="display:block; margin-bottom:0.3rem;">Pension &amp; 401(k)</strong>
+                <span style="font-size:0.9rem; color:var(--text-light);">NexaCorp matches 6% of your salary, 100% vested from day one. Additional voluntary contributions welcome.</span>
+              </div>
+            </li>
+            <li style="background:var(--off-white); border-radius:12px; padding:1.5rem; display:flex; gap:1rem; align-items:flex-start;">
+              <span style="font-size:1.5rem; flex-shrink:0;">💹</span>
+              <div>
+                <strong style="display:block; margin-bottom:0.3rem;">Employee Stock Options</strong>
+                <span style="font-size:0.9rem; color:var(--text-light);">All full-time employees receive RSU grants. Senior roles receive additional ESPP with 15% purchase discount.</span>
+              </div>
+            </li>
+            <li style="background:var(--off-white); border-radius:12px; padding:1.5rem; display:flex; gap:1rem; align-items:flex-start;">
+              <span style="font-size:1.5rem; flex-shrink:0;">🎯</span>
+              <div>
+                <strong style="display:block; margin-bottom:0.3rem;">Annual Bonus</strong>
+                <span style="font-size:0.9rem; color:var(--text-light);">Performance-based bonuses of 10–30% of annual salary, paid in Q1 for the prior year's results.</span>
+              </div>
+            </li>
+            <li style="background:var(--off-white); border-radius:12px; padding:1.5rem; display:flex; gap:1rem; align-items:flex-start;">
+              <span style="font-size:1.5rem; flex-shrink:0;">🏠</span>
+              <div>
+                <strong style="display:block; margin-bottom:0.3rem;">Financial Advisory</strong>
+                <span style="font-size:0.9rem; color:var(--text-light);">Free access to certified financial planners for budgeting, home buying, investments, and retirement planning.</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div style="background:linear-gradient(135deg,var(--navy),var(--blue)); border-radius:20px; padding:3rem; color:white;">
+          <h3 style="color:var(--accent); margin-bottom:1.5rem; font-size:1.4rem;">Total Compensation at a Glance</h3>
+          <div style="display:flex; flex-direction:column; gap:1.25rem;">
+            <div style="display:flex; justify-content:space-between; align-items:center; padding-bottom:1rem; border-bottom:1px solid rgba(255,255,255,0.1);">
+              <span style="font-size:0.9rem; opacity:0.8;">Base Salary</span>
+              <span style="font-weight:700; color:var(--accent-light);">Market Top Quartile</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center; padding-bottom:1rem; border-bottom:1px solid rgba(255,255,255,0.1);">
+              <span style="font-size:0.9rem; opacity:0.8;">Annual Bonus</span>
+              <span style="font-weight:700; color:var(--accent-light);">10–30% of Salary</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center; padding-bottom:1rem; border-bottom:1px solid rgba(255,255,255,0.1);">
+              <span style="font-size:0.9rem; opacity:0.8;">401k Match</span>
+              <span style="font-weight:700; color:var(--accent-light);">Up to 6%</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center; padding-bottom:1rem; border-bottom:1px solid rgba(255,255,255,0.1);">
+              <span style="font-size:0.9rem; opacity:0.8;">Stock (RSU)</span>
+              <span style="font-weight:700; color:var(--accent-light);">Granted Annually</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span style="font-size:0.9rem; opacity:0.8;">Benefits Value</span>
+              <span style="font-weight:700; color:var(--accent-light);">~$28,000/year</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LIFESTYLE BENEFITS ===== -->
+  <section style="background:var(--off-white);">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Lifestyle Perks</span>
+        <h2>Life Beyond the Desk</h2>
+        <p>We want work to fuel your life, not consume it. Our lifestyle benefits keep you balanced and energised.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-body">
+            <div class="icon-box">🏖️</div>
+            <h3>Generous Time Off</h3>
+            <p>25 days PTO + 10 public holidays + 5 wellness days. Unused PTO rolls over (up to 10 days). Sabbatical after 5 years.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <div class="icon-box">💪</div>
+            <h3>Fitness &amp; Gym</h3>
+            <p>$150/month gym reimbursement, free Peloton membership, on-site fitness classes at major offices.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <div class="icon-box">🍽️</div>
+            <h3>Meals &amp; Snacks</h3>
+            <p>Free catered lunches in offices, $200/month meal delivery stipend for remote workers, and healthy snack deliveries.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <div class="icon-box">🚗</div>
+            <h3>Commuter Benefits</h3>
+            <p>Pre-tax commuter accounts, free parking at all major offices, and EV charging stations at no cost to employees.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <div class="icon-box">📱</div>
+            <h3>Tech Stipend</h3>
+            <p>$2,500 home office setup allowance on joining, plus $500/year refresh budget for equipment, peripherals, and software.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <div class="icon-box">✈️</div>
+            <h3>Travel Perks</h3>
+            <p>Business class travel for flights over 6 hours, hotel rewards accumulation, and access to NexaCorp's concierge travel desk.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== POLICIES LINKS ===== -->
+  <section style="background:var(--white);">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Important Documents</span>
+        <h2>Benefits Policies &amp; Resources</h2>
+        <p>Quick access to all benefit-related policies and enrollment guides.</p>
+      </div>
+      <ul class="policy-list">
+        <li><span>📄</span><a href="policies.html">Health Insurance Policy &amp; Plan Summary</a></li>
+        <li><span>📄</span><a href="policies.html">401(k) &amp; Pension Plan Guide</a></li>
+        <li><span>📄</span><a href="policies.html">Parental &amp; Family Leave Policy</a></li>
+        <li><span>📄</span><a href="policies.html">Mental Health &amp; EAP Resources</a></li>
+        <li><span>📄</span><a href="policies.html">Annual Bonus &amp; Equity Policy</a></li>
+        <li><span>📄</span><a href="policies.html">Flexible Work &amp; Hybrid Policy</a></li>
+        <li><span>📄</span><a href="policies.html">PTO &amp; Leave of Absence Policy</a></li>
+        <li><span>📄</span><a href="policies.html">Education &amp; Learning Stipend Policy</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-brand">
+          <div class="nav-logo">N</div>
+          <div class="nav-title" style="font-size:1.2rem;">Nexa<span style="color:var(--accent);">Corp</span> HR</div>
+        </div>
+        <p>Your central hub for everything employee-related at NexaCorp.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="culture.html">Company Culture</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="benefits.html">Benefits</a></li>
+          <li><a href="training.html">Training</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Benefits</h4>
+        <ul>
+          <li><a href="benefits.html#health">Health &amp; Medical</a></li>
+          <li><a href="policies.html">Policy Documents</a></li>
+          <li><a href="#">Benefits Portal Login</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact HR</h4>
+        <ul>
+          <li><a href="mailto:benefits@nexacorp.com">benefits@nexacorp.com</a></li>
+          <li><a href="tel:+15551234567">+1 555 123 4567</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2025 NexaCorp HR Portal. All rights reserved.</span>
+      <span>BIWD2208 Web Design &mdash; Limkokwing University, Lesotho</span>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('navbar').classList.toggle('nav-open');
+    }
+  </script>
+</body>
+</html>
